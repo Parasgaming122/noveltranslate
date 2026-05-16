@@ -1,0 +1,6 @@
+{
+  "name": "Chinese Novel Scraper & Translator",
+  "description": "Scrape Chinese novels from timotxt.com, translate them into English using Gemini AI, and export as EPUB files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
